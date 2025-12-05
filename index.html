@@ -1,0 +1,24 @@
+# Embed Link in I-frame
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embed Link in I-frame</title>
+</head>
+<body>
+    <h1>Embed a Link</h1>
+    <input type="text" id="linkInput" placeholder="Enter your link here" />
+    <button onclick="embedLink()">Embed Link</button>
+    <br><br>
+    <iframe id="linkFrame" style="width: 100%; height: 500px;" src=""></iframe>
+
+    <script>
+        function embedLink() {
+            var link = document.getElementById('linkInput').value;
+            document.getElementById('linkFrame').src = link;
+        }
+    </script>
+</body>
+</html>
